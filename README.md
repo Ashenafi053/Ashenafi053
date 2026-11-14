@@ -82,7 +82,7 @@ A multilingual business website developed to establish an online presence for a 
 - **Languages:** English, Amharic, and Afaan Oromoo.
 - **Focus:** Real-world business visibility and customer communication.
 
-**Live Website:** [ermiwelding.com](http://ermiwelding.com/)
+**Live Website:** (https://ashenafi053.github.io/Ermi-Welding/)
 
 ### 04. Machine Learning Practice
 
