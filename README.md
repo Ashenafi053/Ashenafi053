@@ -84,16 +84,6 @@ A multilingual business website developed to establish an online presence for a 
 
 **Live Website:** (https://ashenafi053.github.io/Ermi-Welding/)
 
-### 04. Machine Learning Practice
-
-Exploring practical Machine Learning through Python-based experiments and projects.
-
-- Supervised learning.
-- Regression and classification.
-- Model evaluation.
-- Data analysis and predictive modeling.
-
-
 ---
 
 ## 📊 GitHub Overview
